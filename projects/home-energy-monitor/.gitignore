@@ -1,0 +1,6 @@
+# Meter readings and local database can contain household data.
+energy_readings.db
+*.db-journal
+__pycache__/
+.pytest_cache/
+.venv/
