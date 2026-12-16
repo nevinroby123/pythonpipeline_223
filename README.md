@@ -54,6 +54,15 @@ An intermediate project that cleans smart-meter CSV data, stores readings in SQL
 - [Local Streamlit dashboard](projects/home-energy-monitor/app.py)
 - [FastAPI service](projects/home-energy-monitor/api.py)
 
+## Private Document Search
+
+A local-first document knowledge base that searches PDF, DOCX, TXT, Markdown, and CSV files, then returns ranked passages with source references. The public demo uses fictional sample documents only.
+
+- [Open the public sample search demo](https://document-search-223.streamlit.app/)
+- [Project guide and local setup](projects/private-document-search/README.md)
+- [Local Streamlit app](projects/private-document-search/app.py)
+- [FastAPI service](projects/private-document-search/api.py)
+
 ## Technology
 
 Python, pandas, Streamlit, Plotly, and CSV-based data workflows.
