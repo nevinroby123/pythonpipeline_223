@@ -67,7 +67,7 @@ A local-first document knowledge base that searches PDF, DOCX, TXT, Markdown, an
 
 An interactive Dublin dashboard comparing first-time-buyer purchase prices, new and existing tenancy rents, and an editable household affordability scenario. The market snapshot is sourced from CSO and RTB/ESRI releases, with periods and assumptions shown in the app.
 
-- [Project guide, sources, and local setup](projects/dublin-housing-affordability/README.md)
+- [Open the public dashboard](https://dublin-housing.streamlit.app/)\n- [Project guide, sources, and local setup](projects/dublin-housing-affordability/README.md)
 - [Dashboard source](projects/dublin-housing-affordability/app.py)
 - [Downloadable market-data snapshot](projects/dublin-housing-affordability/data/market_snapshot.csv)
 
