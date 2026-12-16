@@ -1,0 +1,22 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      KNOWLEDGE_DATABASE_PATH: /data/knowledge_base.sqlite3
+    volumes:
+      - knowledge_data:/data
+
+  api:
+    build: .
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      KNOWLEDGE_DATABASE_PATH: /data/knowledge_base.sqlite3
+    volumes:
+      - knowledge_data:/data
+
+volumes:
+  knowledge_data:
