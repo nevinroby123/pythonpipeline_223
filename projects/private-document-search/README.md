@@ -4,7 +4,7 @@ A local-first document knowledge base for finding the right passage in manuals, 
 
 ## Public demo
 
-The read-only public demo will search fictional sample files only. It has no upload controls and does not store visitor data. The live link will be added after deployment.
+The [read-only public demo](https://document-search-223.streamlit.app/) searches fictional sample files only. It has no upload controls and does not store visitor data.
 
 ## Architecture
 
