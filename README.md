@@ -31,7 +31,7 @@ A local-first dashboard for tracking application stages, interviews, and follow-
 
 A local tracker for organizing job applications, interview stages, and follow-ups, with a separate read-only public demo using fictional sample records.
 
-- [Open the public sample dashboard](https://job-application-tracker.streamlit.app/)
+- [Open the public sample dashboard](https://job-app-tracker-223-demo.streamlit.app/)
 - [Project guide and local setup](projects/job-application-tracker/README.md)
 - [Local tracker source](projects/job-application-tracker/app.py)
 - [Public sample-only app source](projects/job-application-tracker/public_app.py)
