@@ -92,6 +92,7 @@ with overview:
         rent_rows = market[
             market["series"].isin(["new_tenancy_rent", "existing_tenancy_rent"])
             & (market["metric"] == "monthly_standardised_rent_eur")
+            & market["area"].isin(areas)
         ].copy()
         rent_rows["Tenancy"] = rent_rows["series"].map(
             {"new_tenancy_rent": "New tenancy", "existing_tenancy_rent": "Existing tenancy"}
