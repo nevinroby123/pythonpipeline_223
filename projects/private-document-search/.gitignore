@@ -1,0 +1,6 @@
+# Extracted personal document text is stored only in this local database.
+knowledge_base.sqlite3
+*.db-journal
+__pycache__/
+.pytest_cache/
+.venv/
