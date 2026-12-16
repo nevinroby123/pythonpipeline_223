@@ -1,7 +1,7 @@
 """A local-first dashboard for tracking job applications and follow-ups."""
 
 from pathlib import Path
-from datetime import date, timedelta
+from datetime import date
 
 import pandas as pd
 import plotly.express as px
@@ -36,13 +36,6 @@ def save_applications(applications):
     for column in ["applied_date", "follow_up_date"]:
         saved[column] = pd.to_datetime(saved[column], errors="coerce").dt.strftime("%Y-%m-%d")
     saved.to_csv(DATA_FILE, index=False)
-
-
-def days_since_applied(applied_date):
-    """Return the number of days since an application was submitted."""
-    if pd.isna(applied_date):
-        return None
-    return (date.today() - applied_date).days
 
 
 st.title("Job Application Tracker")
