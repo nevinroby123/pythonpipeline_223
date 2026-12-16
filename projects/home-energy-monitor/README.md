@@ -14,7 +14,7 @@ The forecast uses the mean daily usage from the latest seven days. The spike ale
 
 ## Public demo
 
-A read-only public demo uses the included fictional sample readings. It does not accept or store household meter data. The live link will be added here after deployment.
+A read-only public demo uses the included fictional sample readings. It does not accept or store household meter data. [Open the live dashboard](https://home-energy-monitor-223.streamlit.app/).
 
 ## Run locally
 
