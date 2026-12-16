@@ -207,9 +207,15 @@ with st.expander("Add to shopping list"):
                 st.rerun()
 
 st.download_button(
-    "Download pantry and shopping list",
+    "Download pantry backup",
     data=pantry.to_csv(index=False).encode("utf-8"),
     file_name="pantry_backup.csv",
+    mime="text/csv",
+)
+st.download_button(
+    "Download shopping-list backup",
+    data=shopping.to_csv(index=False).encode("utf-8"),
+    file_name="shopping_list_backup.csv",
     mime="text/csv",
 )
 
