@@ -45,6 +45,15 @@ A pantry and shopping planner that highlights food nearing its use-by date and e
 - [Local editable app](projects/grocery-waste-planner/app.py)
 - [Read-only public demo](projects/grocery-waste-planner/public_app.py)
 
+## Home Energy Usage & Cost Monitor
+
+An intermediate project that cleans smart-meter CSV data, stores readings in SQLite, exposes a FastAPI service, and visualizes usage and estimated costs.
+
+- [Open the public sample dashboard](https://home-energy-monitor-223.streamlit.app/)
+- [Project guide, architecture, and local setup](projects/home-energy-monitor/README.md)
+- [Local Streamlit dashboard](projects/home-energy-monitor/app.py)
+- [FastAPI service](projects/home-energy-monitor/api.py)
+
 ## Technology
 
 Python, pandas, Streamlit, Plotly, and CSV-based data workflows.
