@@ -44,8 +44,7 @@ if "last_import_report" in st.session_state:
     )
 
 readings = get_readings()
-using_sample = readings.empty
-if using_sample:
+if readings.empty:
     sample_data = pd.read_csv(SAMPLE_FILE)
     readings, _ = clean_readings(sample_data)
     st.caption("Showing included sample readings. Import your own CSV to start a local history.")
