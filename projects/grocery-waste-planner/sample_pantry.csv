@@ -1,0 +1,13 @@
+item,category,quantity,unit,expiry_date,estimated_value,storage,notes
+Spinach,Produce,1,bag,2026-12-17,1.50,Fridge,Use in pasta or omelette
+Strawberries,Produce,1,punnet,2026-12-18,2.25,Fridge,Wash just before eating
+Milk,Dairy,2,pints,2026-12-19,1.80,Fridge,
+Bread,Bakery,1,loaf,2026-12-20,1.40,Counter,Freeze slices if needed
+Chicken breast,Meat & Fish,2,portions,2026-12-17,4.50,Fridge,Sample item: cook or freeze today
+Eggs,Dairy,6,items,2026-12-25,1.60,Fridge,
+Cheddar,Dairy,1,block,2026-12-26,2.10,Fridge,
+Carrots,Produce,5,items,2026-12-29,0.90,Fridge,
+Rice,Pantry,1,bag,,1.20,Cupboard,
+Pasta,Pantry,2,packs,,1.60,Cupboard,
+Peas,Frozen,1,bag,2027-03-01,1.30,Freezer,
+Yogurt,Dairy,2,pots,2026-12-15,1.00,Fridge,Check before use
