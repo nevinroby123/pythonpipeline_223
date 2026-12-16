@@ -27,6 +27,15 @@ A local-first dashboard for tracking application stages, interviews, and follow-
 - [Dashboard source](projects/job-application-tracker/app.py)
 - [Fictional sample data](projects/job-application-tracker/sample_applications.csv)
 
+## Job Application Tracker
+
+A local tracker for organizing job applications, interview stages, and follow-ups, with a separate read-only public demo using fictional sample records.
+
+- [Open the public sample dashboard](https://job-application-tracker.streamlit.app/)
+- [Project guide and local setup](projects/job-application-tracker/README.md)
+- [Local tracker source](projects/job-application-tracker/app.py)
+- [Public sample-only app source](projects/job-application-tracker/public_app.py)
+
 ## Technology
 
 Python, pandas, Streamlit, Plotly, and CSV-based data workflows.
