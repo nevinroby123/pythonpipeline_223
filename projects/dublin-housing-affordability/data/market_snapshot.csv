@@ -1,0 +1,26 @@
+area,series,metric,value,period,source,source_url
+Dublin City,first_time_buyer,median_purchase_price_eur,417000,2024,CSO First-time buyers 2022-2024,https://www.cso.ie/en/releasesandpublications/fp/fp-ftb/firsttimebuyers2022-2024/properties/
+Fingal,first_time_buyer,median_purchase_price_eur,418000,2024,CSO First-time buyers 2022-2024,https://www.cso.ie/en/releasesandpublications/fp/fp-ftb/firsttimebuyers2022-2024/properties/
+South Dublin,first_time_buyer,median_purchase_price_eur,430000,2024,CSO First-time buyers 2022-2024,https://www.cso.ie/en/releasesandpublications/fp/fp-ftb/firsttimebuyers2022-2024/properties/
+Dún Laoghaire-Rathdown,first_time_buyer,median_purchase_price_eur,580000,2024,CSO First-time buyers 2022-2024,https://www.cso.ie/en/releasesandpublications/fp/fp-ftb/firsttimebuyers2022-2024/properties/
+Dublin City,new_tenancy_rent,monthly_standardised_rent_eur,2384,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dublin City,existing_tenancy_rent,monthly_standardised_rent_eur,1948,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dublin City,new_tenancy_rent,yoy_change_percent,9.8,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dublin City,existing_tenancy_rent,yoy_change_percent,4.1,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Fingal,new_tenancy_rent,monthly_standardised_rent_eur,2464,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Fingal,existing_tenancy_rent,monthly_standardised_rent_eur,1929,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Fingal,new_tenancy_rent,yoy_change_percent,17.4,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Fingal,existing_tenancy_rent,yoy_change_percent,3.7,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+South Dublin,new_tenancy_rent,monthly_standardised_rent_eur,2358,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+South Dublin,existing_tenancy_rent,monthly_standardised_rent_eur,1965,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+South Dublin,new_tenancy_rent,yoy_change_percent,9.1,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+South Dublin,existing_tenancy_rent,yoy_change_percent,2.7,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dún Laoghaire-Rathdown,new_tenancy_rent,monthly_standardised_rent_eur,2811,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dún Laoghaire-Rathdown,existing_tenancy_rent,monthly_standardised_rent_eur,2339,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dún Laoghaire-Rathdown,new_tenancy_rent,yoy_change_percent,11.4,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dún Laoghaire-Rathdown,existing_tenancy_rent,yoy_change_percent,3.5,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dublin,citywide_median_purchase_price,median_purchase_price_eur,500000,12 months to Sep 2026,CSO RPPI September 2026,https://www.cso.ie/en/releasesandpublications/ep/p-rppi/residentialpropertypriceindexseptember2026/
+Dublin,citywide_price_growth,rppi_yoy_percent,3.9,Sep 2026,CSO RPPI September 2026,https://www.cso.ie/en/releasesandpublications/ep/p-rppi/residentialpropertypriceindexseptember2026/
+Dublin,new_tenancy_rent,monthly_standardised_rent_eur,2449,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+Dublin,existing_tenancy_rent,monthly_standardised_rent_eur,2008,Q2 2026,RTB-ESRI Rent Index Q2 2026,https://www.rtb.ie/wp-content/uploads/2026/12/RTB-Rent-Index-Q2-2026-Final.pdf
+
