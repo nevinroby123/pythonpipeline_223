@@ -2,6 +2,8 @@
 
 An interactive dashboard for comparing first-time-buyer purchase prices and private rents across Dublin's four local authorities. It also lets a household explore how income, savings, mortgage rate, and term change a simplified purchase scenario.
 
+**[Open the public dashboard](https://dublin-housing.streamlit.app/)**
+
 ## Features
 
 - Compares RTB/ESRI standardised rents for new and existing tenancies across Dublin City, Fingal, South Dublin, and Dún Laoghaire-Rathdown.
