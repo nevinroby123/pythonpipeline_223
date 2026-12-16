@@ -1,0 +1,421 @@
+application_id,candidate_id,role,source,stage,changed_at
+APP-0001,CAND-0001,Data Analyst,Referral,Applied,2026-11-06
+APP-0001,CAND-0001,Data Analyst,Referral,Screening,2026-11-10
+APP-0001,CAND-0001,Data Analyst,Referral,Rejected,2026-11-15
+APP-0002,CAND-0002,Data Analyst,Company Careers,Applied,2026-12-07
+APP-0002,CAND-0002,Data Analyst,Company Careers,Screening,2026-12-12
+APP-0003,CAND-0003,Data Analyst,Company Careers,Applied,2026-09-11
+APP-0003,CAND-0003,Data Analyst,Company Careers,Screening,2026-09-21
+APP-0003,CAND-0003,Data Analyst,Company Careers,Interview,2026-09-30
+APP-0004,CAND-0004,Data Analyst,Job Board,Applied,2026-11-21
+APP-0004,CAND-0004,Data Analyst,Job Board,Screening,2026-11-28
+APP-0004,CAND-0004,Data Analyst,Job Board,Interview,2026-12-03
+APP-0004,CAND-0004,Data Analyst,Job Board,Rejected,2026-12-04
+APP-0005,CAND-0005,Customer Success Manager,Referral,Applied,2026-08-25
+APP-0005,CAND-0005,Customer Success Manager,Referral,Screening,2026-08-31
+APP-0005,CAND-0005,Customer Success Manager,Referral,Rejected,2026-09-05
+APP-0006,CAND-0006,Data Analyst,Recruitment Agency,Applied,2026-10-24
+APP-0006,CAND-0006,Data Analyst,Recruitment Agency,Screening,2026-10-30
+APP-0006,CAND-0006,Data Analyst,Recruitment Agency,Rejected,2026-11-02
+APP-0007,CAND-0007,Software Engineer,Company Careers,Applied,2026-12-06
+APP-0007,CAND-0007,Software Engineer,Company Careers,Screening,2026-12-12
+APP-0008,CAND-0008,Data Analyst,LinkedIn,Applied,2026-10-14
+APP-0008,CAND-0008,Data Analyst,LinkedIn,Screening,2026-10-21
+APP-0008,CAND-0008,Data Analyst,LinkedIn,Interview,2026-10-28
+APP-0008,CAND-0008,Data Analyst,LinkedIn,Final Interview,2026-11-03
+APP-0008,CAND-0008,Data Analyst,LinkedIn,Offer,2026-11-15
+APP-0008,CAND-0008,Data Analyst,LinkedIn,Hired,2026-11-20
+APP-0009,CAND-0009,Software Engineer,LinkedIn,Applied,2026-11-10
+APP-0009,CAND-0009,Software Engineer,LinkedIn,Screening,2026-11-18
+APP-0009,CAND-0009,Software Engineer,LinkedIn,Interview,2026-11-30
+APP-0009,CAND-0009,Software Engineer,LinkedIn,Rejected,2026-12-03
+APP-0010,CAND-0010,Data Analyst,Referral,Applied,2026-12-07
+APP-0010,CAND-0010,Data Analyst,Referral,Rejected,2026-12-08
+APP-0011,CAND-0011,Software Engineer,Job Board,Applied,2026-09-30
+APP-0011,CAND-0011,Software Engineer,Job Board,Rejected,2026-10-04
+APP-0012,CAND-0012,Customer Success Manager,Job Board,Applied,2026-09-20
+APP-0012,CAND-0012,Customer Success Manager,Job Board,Screening,2026-09-26
+APP-0012,CAND-0012,Customer Success Manager,Job Board,Interview,2026-10-06
+APP-0012,CAND-0012,Customer Success Manager,Job Board,Final Interview,2026-10-17
+APP-0012,CAND-0012,Customer Success Manager,Job Board,Offer,2026-10-28
+APP-0012,CAND-0012,Customer Success Manager,Job Board,Hired,2026-10-30
+APP-0013,CAND-0013,Software Engineer,LinkedIn,Applied,2026-11-30
+APP-0013,CAND-0013,Software Engineer,LinkedIn,Screening,2026-12-03
+APP-0013,CAND-0013,Software Engineer,LinkedIn,Interview,2026-12-07
+APP-0013,CAND-0013,Software Engineer,LinkedIn,Rejected,2026-12-08
+APP-0014,CAND-0014,Customer Success Manager,LinkedIn,Applied,2026-10-13
+APP-0014,CAND-0014,Customer Success Manager,LinkedIn,Screening,2026-10-23
+APP-0014,CAND-0014,Customer Success Manager,LinkedIn,Rejected,2026-10-24
+APP-0015,CAND-0015,Product Designer,Job Board,Applied,2026-10-29
+APP-0015,CAND-0015,Product Designer,Job Board,Screening,2026-11-06
+APP-0015,CAND-0015,Product Designer,Job Board,Interview,2026-11-08
+APP-0016,CAND-0016,Product Designer,Recruitment Agency,Applied,2026-09-05
+APP-0016,CAND-0016,Product Designer,Recruitment Agency,Screening,2026-09-08
+APP-0016,CAND-0016,Product Designer,Recruitment Agency,Rejected,2026-09-13
+APP-0017,CAND-0017,Software Engineer,Referral,Applied,2026-09-05
+APP-0017,CAND-0017,Software Engineer,Referral,Screening,2026-09-15
+APP-0017,CAND-0017,Software Engineer,Referral,Rejected,2026-09-19
+APP-0018,CAND-0018,Data Analyst,Referral,Applied,2026-10-26
+APP-0019,CAND-0019,Product Designer,Referral,Applied,2026-11-11
+APP-0020,CAND-0020,Data Analyst,Job Board,Applied,2026-08-29
+APP-0020,CAND-0020,Data Analyst,Job Board,Screening,2026-09-08
+APP-0020,CAND-0020,Data Analyst,Job Board,Rejected,2026-09-12
+APP-0021,CAND-0021,Software Engineer,LinkedIn,Applied,2026-08-22
+APP-0021,CAND-0021,Software Engineer,LinkedIn,Screening,2026-08-27
+APP-0021,CAND-0021,Software Engineer,LinkedIn,Rejected,2026-08-29
+APP-0022,CAND-0022,Product Designer,LinkedIn,Applied,2026-09-17
+APP-0022,CAND-0022,Product Designer,LinkedIn,Screening,2026-09-26
+APP-0022,CAND-0022,Product Designer,LinkedIn,Rejected,2026-09-28
+APP-0023,CAND-0023,Software Engineer,Referral,Applied,2026-12-09
+APP-0023,CAND-0023,Software Engineer,Referral,Screening,2026-12-14
+APP-0023,CAND-0023,Software Engineer,Referral,Interview,2026-12-16
+APP-0024,CAND-0024,Data Analyst,Referral,Applied,2026-08-18
+APP-0024,CAND-0024,Data Analyst,Referral,Screening,2026-08-25
+APP-0024,CAND-0024,Data Analyst,Referral,Interview,2026-08-30
+APP-0024,CAND-0024,Data Analyst,Referral,Final Interview,2026-09-08
+APP-0024,CAND-0024,Data Analyst,Referral,Offer,2026-09-12
+APP-0025,CAND-0025,Customer Success Manager,LinkedIn,Applied,2026-10-12
+APP-0025,CAND-0025,Customer Success Manager,LinkedIn,Rejected,2026-10-13
+APP-0026,CAND-0026,Customer Success Manager,LinkedIn,Applied,2026-10-20
+APP-0026,CAND-0026,Customer Success Manager,LinkedIn,Screening,2026-10-22
+APP-0026,CAND-0026,Customer Success Manager,LinkedIn,Interview,2026-11-03
+APP-0026,CAND-0026,Customer Success Manager,LinkedIn,Final Interview,2026-11-11
+APP-0027,CAND-0027,Data Analyst,LinkedIn,Applied,2026-11-17
+APP-0027,CAND-0027,Data Analyst,LinkedIn,Screening,2026-11-21
+APP-0027,CAND-0027,Data Analyst,LinkedIn,Interview,2026-11-27
+APP-0027,CAND-0027,Data Analyst,LinkedIn,Final Interview,2026-11-30
+APP-0027,CAND-0027,Data Analyst,LinkedIn,Offer,2026-12-10
+APP-0027,CAND-0027,Data Analyst,LinkedIn,Hired,2026-12-16
+APP-0028,CAND-0028,Data Analyst,Recruitment Agency,Applied,2026-09-06
+APP-0028,CAND-0028,Data Analyst,Recruitment Agency,Rejected,2026-09-10
+APP-0029,CAND-0029,Customer Success Manager,Referral,Applied,2026-10-21
+APP-0029,CAND-0029,Customer Success Manager,Referral,Rejected,2026-10-22
+APP-0030,CAND-0030,Customer Success Manager,LinkedIn,Applied,2026-09-02
+APP-0030,CAND-0030,Customer Success Manager,LinkedIn,Rejected,2026-09-07
+APP-0031,CAND-0031,Customer Success Manager,Referral,Applied,2026-11-04
+APP-0031,CAND-0031,Customer Success Manager,Referral,Screening,2026-11-06
+APP-0031,CAND-0031,Customer Success Manager,Referral,Interview,2026-11-16
+APP-0031,CAND-0031,Customer Success Manager,Referral,Final Interview,2026-11-23
+APP-0031,CAND-0031,Customer Success Manager,Referral,Offer,2026-12-04
+APP-0031,CAND-0031,Customer Success Manager,Referral,Hired,2026-12-11
+APP-0032,CAND-0032,Software Engineer,Referral,Applied,2026-10-07
+APP-0032,CAND-0032,Software Engineer,Referral,Screening,2026-10-11
+APP-0032,CAND-0032,Software Engineer,Referral,Interview,2026-10-14
+APP-0032,CAND-0032,Software Engineer,Referral,Rejected,2026-10-15
+APP-0033,CAND-0033,Software Engineer,Company Careers,Applied,2026-12-06
+APP-0033,CAND-0033,Software Engineer,Company Careers,Screening,2026-12-14
+APP-0034,CAND-0034,Product Designer,Recruitment Agency,Applied,2026-11-15
+APP-0034,CAND-0034,Product Designer,Recruitment Agency,Screening,2026-11-22
+APP-0034,CAND-0034,Product Designer,Recruitment Agency,Interview,2026-11-30
+APP-0034,CAND-0034,Product Designer,Recruitment Agency,Final Interview,2026-12-12
+APP-0035,CAND-0035,Data Analyst,Referral,Applied,2026-09-23
+APP-0036,CAND-0036,Data Analyst,LinkedIn,Applied,2026-10-08
+APP-0036,CAND-0036,Data Analyst,LinkedIn,Screening,2026-10-15
+APP-0037,CAND-0037,Product Designer,LinkedIn,Applied,2026-10-16
+APP-0037,CAND-0037,Product Designer,LinkedIn,Rejected,2026-10-21
+APP-0038,CAND-0038,Data Analyst,Company Careers,Applied,2026-10-02
+APP-0038,CAND-0038,Data Analyst,Company Careers,Screening,2026-10-14
+APP-0038,CAND-0038,Data Analyst,Company Careers,Interview,2026-10-18
+APP-0038,CAND-0038,Data Analyst,Company Careers,Final Interview,2026-10-21
+APP-0038,CAND-0038,Data Analyst,Company Careers,Rejected,2026-10-24
+APP-0039,CAND-0039,Software Engineer,Company Careers,Applied,2026-11-15
+APP-0039,CAND-0039,Software Engineer,Company Careers,Screening,2026-11-21
+APP-0039,CAND-0039,Software Engineer,Company Careers,Interview,2026-11-27
+APP-0040,CAND-0040,Data Analyst,Company Careers,Applied,2026-08-27
+APP-0040,CAND-0040,Data Analyst,Company Careers,Screening,2026-08-29
+APP-0040,CAND-0040,Data Analyst,Company Careers,Interview,2026-09-02
+APP-0040,CAND-0040,Data Analyst,Company Careers,Rejected,2026-09-06
+APP-0041,CAND-0041,Customer Success Manager,Company Careers,Applied,2026-11-27
+APP-0041,CAND-0041,Customer Success Manager,Company Careers,Screening,2026-12-01
+APP-0041,CAND-0041,Customer Success Manager,Company Careers,Interview,2026-12-08
+APP-0041,CAND-0041,Customer Success Manager,Company Careers,Rejected,2026-12-10
+APP-0042,CAND-0042,Data Analyst,LinkedIn,Applied,2026-08-18
+APP-0043,CAND-0043,Data Analyst,Job Board,Applied,2026-11-15
+APP-0043,CAND-0043,Data Analyst,Job Board,Screening,2026-11-27
+APP-0043,CAND-0043,Data Analyst,Job Board,Interview,2026-12-07
+APP-0043,CAND-0043,Data Analyst,Job Board,Rejected,2026-12-12
+APP-0044,CAND-0044,Software Engineer,Recruitment Agency,Applied,2026-11-11
+APP-0045,CAND-0045,Software Engineer,Job Board,Applied,2026-12-08
+APP-0045,CAND-0045,Software Engineer,Job Board,Screening,2026-12-15
+APP-0046,CAND-0046,Product Designer,Referral,Applied,2026-09-13
+APP-0046,CAND-0046,Product Designer,Referral,Screening,2026-09-15
+APP-0046,CAND-0046,Product Designer,Referral,Rejected,2026-09-19
+APP-0047,CAND-0047,Product Designer,LinkedIn,Applied,2026-09-01
+APP-0047,CAND-0047,Product Designer,LinkedIn,Rejected,2026-09-03
+APP-0048,CAND-0048,Customer Success Manager,LinkedIn,Applied,2026-08-23
+APP-0048,CAND-0048,Customer Success Manager,LinkedIn,Screening,2026-08-29
+APP-0048,CAND-0048,Customer Success Manager,LinkedIn,Interview,2026-09-08
+APP-0048,CAND-0048,Customer Success Manager,LinkedIn,Final Interview,2026-09-18
+APP-0048,CAND-0048,Customer Success Manager,LinkedIn,Offer,2026-09-20
+APP-0048,CAND-0048,Customer Success Manager,LinkedIn,Hired,2026-09-23
+APP-0049,CAND-0049,Software Engineer,Company Careers,Applied,2026-11-08
+APP-0049,CAND-0049,Software Engineer,Company Careers,Screening,2026-11-19
+APP-0049,CAND-0049,Software Engineer,Company Careers,Interview,2026-11-26
+APP-0049,CAND-0049,Software Engineer,Company Careers,Final Interview,2026-12-06
+APP-0050,CAND-0050,Software Engineer,LinkedIn,Applied,2026-09-12
+APP-0050,CAND-0050,Software Engineer,LinkedIn,Screening,2026-09-22
+APP-0050,CAND-0050,Software Engineer,LinkedIn,Rejected,2026-09-24
+APP-0051,CAND-0051,Product Designer,LinkedIn,Applied,2026-09-17
+APP-0051,CAND-0051,Product Designer,LinkedIn,Rejected,2026-09-18
+APP-0052,CAND-0052,Product Designer,LinkedIn,Applied,2026-09-17
+APP-0052,CAND-0052,Product Designer,LinkedIn,Screening,2026-09-25
+APP-0052,CAND-0052,Product Designer,LinkedIn,Interview,2026-10-05
+APP-0052,CAND-0052,Product Designer,LinkedIn,Final Interview,2026-10-13
+APP-0052,CAND-0052,Product Designer,LinkedIn,Offer,2026-10-21
+APP-0052,CAND-0052,Product Designer,LinkedIn,Hired,2026-10-23
+APP-0053,CAND-0053,Product Designer,LinkedIn,Applied,2026-08-27
+APP-0053,CAND-0053,Product Designer,LinkedIn,Screening,2026-09-02
+APP-0053,CAND-0053,Product Designer,LinkedIn,Interview,2026-09-13
+APP-0053,CAND-0053,Product Designer,LinkedIn,Rejected,2026-09-17
+APP-0054,CAND-0054,Customer Success Manager,Company Careers,Applied,2026-10-07
+APP-0054,CAND-0054,Customer Success Manager,Company Careers,Screening,2026-10-11
+APP-0054,CAND-0054,Customer Success Manager,Company Careers,Interview,2026-10-17
+APP-0054,CAND-0054,Customer Success Manager,Company Careers,Final Interview,2026-10-29
+APP-0054,CAND-0054,Customer Success Manager,Company Careers,Offer,2026-11-01
+APP-0055,CAND-0055,Product Designer,Referral,Applied,2026-11-16
+APP-0055,CAND-0055,Product Designer,Referral,Screening,2026-11-18
+APP-0055,CAND-0055,Product Designer,Referral,Interview,2026-11-27
+APP-0055,CAND-0055,Product Designer,Referral,Rejected,2026-12-01
+APP-0056,CAND-0056,Customer Success Manager,Job Board,Applied,2026-09-29
+APP-0056,CAND-0056,Customer Success Manager,Job Board,Screening,2026-10-07
+APP-0056,CAND-0056,Customer Success Manager,Job Board,Interview,2026-10-12
+APP-0056,CAND-0056,Customer Success Manager,Job Board,Final Interview,2026-10-14
+APP-0057,CAND-0057,Data Analyst,Job Board,Applied,2026-11-13
+APP-0057,CAND-0057,Data Analyst,Job Board,Screening,2026-11-23
+APP-0057,CAND-0057,Data Analyst,Job Board,Interview,2026-12-03
+APP-0057,CAND-0057,Data Analyst,Job Board,Final Interview,2026-12-06
+APP-0057,CAND-0057,Data Analyst,Job Board,Offer,2026-12-15
+APP-0058,CAND-0058,Product Designer,Recruitment Agency,Applied,2026-08-19
+APP-0058,CAND-0058,Product Designer,Recruitment Agency,Screening,2026-08-29
+APP-0058,CAND-0058,Product Designer,Recruitment Agency,Interview,2026-09-08
+APP-0058,CAND-0058,Product Designer,Recruitment Agency,Final Interview,2026-09-12
+APP-0058,CAND-0058,Product Designer,Recruitment Agency,Rejected,2026-09-15
+APP-0059,CAND-0059,Software Engineer,Job Board,Applied,2026-11-06
+APP-0059,CAND-0059,Software Engineer,Job Board,Screening,2026-11-16
+APP-0059,CAND-0059,Software Engineer,Job Board,Interview,2026-11-21
+APP-0059,CAND-0059,Software Engineer,Job Board,Final Interview,2026-11-24
+APP-0059,CAND-0059,Software Engineer,Job Board,Offer,2026-11-29
+APP-0059,CAND-0059,Software Engineer,Job Board,Hired,2026-12-02
+APP-0060,CAND-0060,Data Analyst,Referral,Applied,2026-11-12
+APP-0060,CAND-0060,Data Analyst,Referral,Screening,2026-11-16
+APP-0060,CAND-0060,Data Analyst,Referral,Interview,2026-11-19
+APP-0060,CAND-0060,Data Analyst,Referral,Final Interview,2026-11-26
+APP-0060,CAND-0060,Data Analyst,Referral,Offer,2026-12-04
+APP-0060,CAND-0060,Data Analyst,Referral,Hired,2026-12-11
+APP-0061,CAND-0061,Customer Success Manager,LinkedIn,Applied,2026-09-04
+APP-0061,CAND-0061,Customer Success Manager,LinkedIn,Screening,2026-09-06
+APP-0061,CAND-0061,Customer Success Manager,LinkedIn,Rejected,2026-09-10
+APP-0062,CAND-0062,Customer Success Manager,Referral,Applied,2026-10-27
+APP-0062,CAND-0062,Customer Success Manager,Referral,Screening,2026-11-04
+APP-0063,CAND-0063,Customer Success Manager,LinkedIn,Applied,2026-09-08
+APP-0063,CAND-0063,Customer Success Manager,LinkedIn,Screening,2026-09-19
+APP-0063,CAND-0063,Customer Success Manager,LinkedIn,Rejected,2026-09-22
+APP-0064,CAND-0064,Customer Success Manager,LinkedIn,Applied,2026-10-23
+APP-0064,CAND-0064,Customer Success Manager,LinkedIn,Screening,2026-11-04
+APP-0064,CAND-0064,Customer Success Manager,LinkedIn,Rejected,2026-11-08
+APP-0065,CAND-0065,Software Engineer,Recruitment Agency,Applied,2026-10-04
+APP-0065,CAND-0065,Software Engineer,Recruitment Agency,Screening,2026-10-12
+APP-0065,CAND-0065,Software Engineer,Recruitment Agency,Interview,2026-10-24
+APP-0065,CAND-0065,Software Engineer,Recruitment Agency,Final Interview,2026-11-05
+APP-0065,CAND-0065,Software Engineer,Recruitment Agency,Offer,2026-11-14
+APP-0065,CAND-0065,Software Engineer,Recruitment Agency,Hired,2026-11-17
+APP-0066,CAND-0066,Customer Success Manager,LinkedIn,Applied,2026-10-14
+APP-0066,CAND-0066,Customer Success Manager,LinkedIn,Screening,2026-10-22
+APP-0066,CAND-0066,Customer Success Manager,LinkedIn,Interview,2026-10-30
+APP-0066,CAND-0066,Customer Success Manager,LinkedIn,Final Interview,2026-11-02
+APP-0066,CAND-0066,Customer Success Manager,LinkedIn,Offer,2026-11-12
+APP-0066,CAND-0066,Customer Success Manager,LinkedIn,Hired,2026-11-15
+APP-0067,CAND-0067,Software Engineer,Company Careers,Applied,2026-09-03
+APP-0067,CAND-0067,Software Engineer,Company Careers,Rejected,2026-09-04
+APP-0068,CAND-0068,Software Engineer,Referral,Applied,2026-12-09
+APP-0068,CAND-0068,Software Engineer,Referral,Screening,2026-12-14
+APP-0069,CAND-0069,Data Analyst,Company Careers,Applied,2026-11-14
+APP-0069,CAND-0069,Data Analyst,Company Careers,Screening,2026-11-20
+APP-0069,CAND-0069,Data Analyst,Company Careers,Rejected,2026-11-25
+APP-0070,CAND-0070,Data Analyst,Job Board,Applied,2026-11-21
+APP-0070,CAND-0070,Data Analyst,Job Board,Rejected,2026-11-22
+APP-0071,CAND-0071,Product Designer,Company Careers,Applied,2026-10-24
+APP-0071,CAND-0071,Product Designer,Company Careers,Screening,2026-10-29
+APP-0071,CAND-0071,Product Designer,Company Careers,Interview,2026-11-10
+APP-0071,CAND-0071,Product Designer,Company Careers,Final Interview,2026-11-16
+APP-0071,CAND-0071,Product Designer,Company Careers,Rejected,2026-11-17
+APP-0072,CAND-0072,Data Analyst,LinkedIn,Applied,2026-10-18
+APP-0072,CAND-0072,Data Analyst,LinkedIn,Screening,2026-10-21
+APP-0072,CAND-0072,Data Analyst,LinkedIn,Interview,2026-10-28
+APP-0072,CAND-0072,Data Analyst,LinkedIn,Final Interview,2026-11-05
+APP-0072,CAND-0072,Data Analyst,LinkedIn,Rejected,2026-11-08
+APP-0073,CAND-0073,Customer Success Manager,Company Careers,Applied,2026-10-17
+APP-0073,CAND-0073,Customer Success Manager,Company Careers,Screening,2026-10-27
+APP-0073,CAND-0073,Customer Success Manager,Company Careers,Rejected,2026-11-01
+APP-0074,CAND-0074,Customer Success Manager,LinkedIn,Applied,2026-08-28
+APP-0074,CAND-0074,Customer Success Manager,LinkedIn,Screening,2026-09-03
+APP-0074,CAND-0074,Customer Success Manager,LinkedIn,Interview,2026-09-08
+APP-0074,CAND-0074,Customer Success Manager,LinkedIn,Rejected,2026-09-12
+APP-0075,CAND-0075,Software Engineer,Job Board,Applied,2026-09-30
+APP-0075,CAND-0075,Software Engineer,Job Board,Screening,2026-10-08
+APP-0075,CAND-0075,Software Engineer,Job Board,Interview,2026-10-17
+APP-0075,CAND-0075,Software Engineer,Job Board,Rejected,2026-10-19
+APP-0076,CAND-0076,Product Designer,Job Board,Applied,2026-10-29
+APP-0076,CAND-0076,Product Designer,Job Board,Screening,2026-11-09
+APP-0076,CAND-0076,Product Designer,Job Board,Interview,2026-11-15
+APP-0076,CAND-0076,Product Designer,Job Board,Final Interview,2026-11-25
+APP-0076,CAND-0076,Product Designer,Job Board,Rejected,2026-11-29
+APP-0077,CAND-0077,Customer Success Manager,Company Careers,Applied,2026-11-11
+APP-0077,CAND-0077,Customer Success Manager,Company Careers,Screening,2026-11-23
+APP-0077,CAND-0077,Customer Success Manager,Company Careers,Interview,2026-12-02
+APP-0077,CAND-0077,Customer Success Manager,Company Careers,Rejected,2026-12-04
+APP-0078,CAND-0078,Customer Success Manager,Company Careers,Applied,2026-11-02
+APP-0078,CAND-0078,Customer Success Manager,Company Careers,Screening,2026-11-09
+APP-0078,CAND-0078,Customer Success Manager,Company Careers,Interview,2026-11-19
+APP-0078,CAND-0078,Customer Success Manager,Company Careers,Final Interview,2026-11-29
+APP-0078,CAND-0078,Customer Success Manager,Company Careers,Offer,2026-12-08
+APP-0078,CAND-0078,Customer Success Manager,Company Careers,Hired,2026-12-11
+APP-0079,CAND-0079,Software Engineer,Referral,Applied,2026-11-17
+APP-0079,CAND-0079,Software Engineer,Referral,Screening,2026-11-27
+APP-0079,CAND-0079,Software Engineer,Referral,Rejected,2026-11-29
+APP-0080,CAND-0080,Software Engineer,Job Board,Applied,2026-11-06
+APP-0080,CAND-0080,Software Engineer,Job Board,Screening,2026-11-16
+APP-0080,CAND-0080,Software Engineer,Job Board,Interview,2026-11-19
+APP-0080,CAND-0080,Software Engineer,Job Board,Rejected,2026-11-22
+APP-0081,CAND-0081,Software Engineer,LinkedIn,Applied,2026-09-12
+APP-0081,CAND-0081,Software Engineer,LinkedIn,Screening,2026-09-18
+APP-0081,CAND-0081,Software Engineer,LinkedIn,Interview,2026-09-20
+APP-0081,CAND-0081,Software Engineer,LinkedIn,Final Interview,2026-09-24
+APP-0081,CAND-0081,Software Engineer,LinkedIn,Offer,2026-10-03
+APP-0081,CAND-0081,Software Engineer,LinkedIn,Hired,2026-10-04
+APP-0082,CAND-0082,Product Designer,LinkedIn,Applied,2026-10-16
+APP-0082,CAND-0082,Product Designer,LinkedIn,Screening,2026-10-18
+APP-0082,CAND-0082,Product Designer,LinkedIn,Interview,2026-10-27
+APP-0082,CAND-0082,Product Designer,LinkedIn,Final Interview,2026-10-30
+APP-0082,CAND-0082,Product Designer,LinkedIn,Offer,2026-11-02
+APP-0082,CAND-0082,Product Designer,LinkedIn,Hired,2026-11-08
+APP-0083,CAND-0083,Data Analyst,Referral,Applied,2026-08-30
+APP-0083,CAND-0083,Data Analyst,Referral,Screening,2026-09-05
+APP-0083,CAND-0083,Data Analyst,Referral,Interview,2026-09-10
+APP-0083,CAND-0083,Data Analyst,Referral,Final Interview,2026-09-18
+APP-0083,CAND-0083,Data Analyst,Referral,Offer,2026-09-29
+APP-0083,CAND-0083,Data Analyst,Referral,Hired,2026-10-04
+APP-0084,CAND-0084,Customer Success Manager,LinkedIn,Applied,2026-10-16
+APP-0084,CAND-0084,Customer Success Manager,LinkedIn,Screening,2026-10-27
+APP-0084,CAND-0084,Customer Success Manager,LinkedIn,Rejected,2026-11-01
+APP-0085,CAND-0085,Data Analyst,Company Careers,Applied,2026-09-08
+APP-0085,CAND-0085,Data Analyst,Company Careers,Screening,2026-09-13
+APP-0085,CAND-0085,Data Analyst,Company Careers,Interview,2026-09-19
+APP-0085,CAND-0085,Data Analyst,Company Careers,Rejected,2026-09-21
+APP-0086,CAND-0086,Data Analyst,Referral,Applied,2026-10-20
+APP-0086,CAND-0086,Data Analyst,Referral,Screening,2026-10-31
+APP-0086,CAND-0086,Data Analyst,Referral,Interview,2026-11-02
+APP-0086,CAND-0086,Data Analyst,Referral,Final Interview,2026-11-08
+APP-0086,CAND-0086,Data Analyst,Referral,Offer,2026-11-17
+APP-0086,CAND-0086,Data Analyst,Referral,Hired,2026-11-19
+APP-0087,CAND-0087,Product Designer,Job Board,Applied,2026-09-22
+APP-0087,CAND-0087,Product Designer,Job Board,Screening,2026-09-27
+APP-0087,CAND-0087,Product Designer,Job Board,Interview,2026-10-07
+APP-0087,CAND-0087,Product Designer,Job Board,Final Interview,2026-10-11
+APP-0088,CAND-0088,Data Analyst,Referral,Applied,2026-09-01
+APP-0088,CAND-0088,Data Analyst,Referral,Screening,2026-09-12
+APP-0088,CAND-0088,Data Analyst,Referral,Rejected,2026-09-16
+APP-0089,CAND-0089,Product Designer,Company Careers,Applied,2026-11-07
+APP-0089,CAND-0089,Product Designer,Company Careers,Screening,2026-11-16
+APP-0089,CAND-0089,Product Designer,Company Careers,Interview,2026-11-27
+APP-0089,CAND-0089,Product Designer,Company Careers,Final Interview,2026-12-05
+APP-0089,CAND-0089,Product Designer,Company Careers,Rejected,2026-12-06
+APP-0090,CAND-0090,Data Analyst,Referral,Applied,2026-09-16
+APP-0090,CAND-0090,Data Analyst,Referral,Rejected,2026-09-17
+APP-0091,CAND-0091,Product Designer,Company Careers,Applied,2026-09-05
+APP-0091,CAND-0091,Product Designer,Company Careers,Screening,2026-09-14
+APP-0091,CAND-0091,Product Designer,Company Careers,Interview,2026-09-23
+APP-0091,CAND-0091,Product Designer,Company Careers,Rejected,2026-09-28
+APP-0092,CAND-0092,Customer Success Manager,Company Careers,Applied,2026-10-10
+APP-0092,CAND-0092,Customer Success Manager,Company Careers,Rejected,2026-10-14
+APP-0093,CAND-0093,Product Designer,LinkedIn,Applied,2026-11-28
+APP-0093,CAND-0093,Product Designer,LinkedIn,Rejected,2026-12-02
+APP-0094,CAND-0094,Product Designer,Company Careers,Applied,2026-10-21
+APP-0094,CAND-0094,Product Designer,Company Careers,Rejected,2026-10-25
+APP-0095,CAND-0095,Data Analyst,LinkedIn,Applied,2026-10-31
+APP-0095,CAND-0095,Data Analyst,LinkedIn,Screening,2026-11-08
+APP-0096,CAND-0096,Data Analyst,Company Careers,Applied,2026-10-03
+APP-0096,CAND-0096,Data Analyst,Company Careers,Screening,2026-10-05
+APP-0096,CAND-0096,Data Analyst,Company Careers,Interview,2026-10-12
+APP-0096,CAND-0096,Data Analyst,Company Careers,Rejected,2026-10-16
+APP-0097,CAND-0097,Data Analyst,Referral,Applied,2026-10-02
+APP-0097,CAND-0097,Data Analyst,Referral,Screening,2026-10-08
+APP-0097,CAND-0097,Data Analyst,Referral,Interview,2026-10-17
+APP-0097,CAND-0097,Data Analyst,Referral,Final Interview,2026-10-29
+APP-0097,CAND-0097,Data Analyst,Referral,Offer,2026-11-03
+APP-0097,CAND-0097,Data Analyst,Referral,Rejected,2026-11-04
+APP-0098,CAND-0098,Customer Success Manager,Referral,Applied,2026-08-26
+APP-0098,CAND-0098,Customer Success Manager,Referral,Rejected,2026-08-27
+APP-0099,CAND-0099,Software Engineer,LinkedIn,Applied,2026-09-11
+APP-0099,CAND-0099,Software Engineer,LinkedIn,Screening,2026-09-17
+APP-0099,CAND-0099,Software Engineer,LinkedIn,Interview,2026-09-26
+APP-0099,CAND-0099,Software Engineer,LinkedIn,Rejected,2026-10-01
+APP-0100,CAND-0100,Software Engineer,LinkedIn,Applied,2026-09-26
+APP-0100,CAND-0100,Software Engineer,LinkedIn,Screening,2026-09-30
+APP-0100,CAND-0100,Software Engineer,LinkedIn,Rejected,2026-10-04
+APP-0101,CAND-0101,Product Designer,Recruitment Agency,Applied,2026-10-08
+APP-0101,CAND-0101,Product Designer,Recruitment Agency,Screening,2026-10-10
+APP-0101,CAND-0101,Product Designer,Recruitment Agency,Interview,2026-10-16
+APP-0101,CAND-0101,Product Designer,Recruitment Agency,Rejected,2026-10-20
+APP-0102,CAND-0102,Software Engineer,LinkedIn,Applied,2026-10-11
+APP-0102,CAND-0102,Software Engineer,LinkedIn,Screening,2026-10-21
+APP-0102,CAND-0102,Software Engineer,LinkedIn,Rejected,2026-10-24
+APP-0103,CAND-0103,Software Engineer,Recruitment Agency,Applied,2026-11-11
+APP-0103,CAND-0103,Software Engineer,Recruitment Agency,Screening,2026-11-16
+APP-0103,CAND-0103,Software Engineer,Recruitment Agency,Rejected,2026-11-19
+APP-0104,CAND-0104,Customer Success Manager,Company Careers,Applied,2026-08-30
+APP-0104,CAND-0104,Customer Success Manager,Company Careers,Screening,2026-09-11
+APP-0104,CAND-0104,Customer Success Manager,Company Careers,Rejected,2026-09-13
+APP-0105,CAND-0105,Customer Success Manager,Recruitment Agency,Applied,2026-11-25
+APP-0105,CAND-0105,Customer Success Manager,Recruitment Agency,Screening,2026-12-06
+APP-0105,CAND-0105,Customer Success Manager,Recruitment Agency,Interview,2026-12-09
+APP-0105,CAND-0105,Customer Success Manager,Recruitment Agency,Rejected,2026-12-14
+APP-0106,CAND-0106,Customer Success Manager,Referral,Applied,2026-11-23
+APP-0106,CAND-0106,Customer Success Manager,Referral,Screening,2026-12-05
+APP-0106,CAND-0106,Customer Success Manager,Referral,Rejected,2026-12-08
+APP-0107,CAND-0107,Product Designer,Company Careers,Applied,2026-10-22
+APP-0107,CAND-0107,Product Designer,Company Careers,Screening,2026-10-29
+APP-0108,CAND-0108,Customer Success Manager,Recruitment Agency,Applied,2026-09-22
+APP-0108,CAND-0108,Customer Success Manager,Recruitment Agency,Screening,2026-10-01
+APP-0108,CAND-0108,Customer Success Manager,Recruitment Agency,Rejected,2026-10-02
+APP-0109,CAND-0109,Software Engineer,Company Careers,Applied,2026-11-05
+APP-0109,CAND-0109,Software Engineer,Company Careers,Rejected,2026-11-09
+APP-0110,CAND-0110,Data Analyst,Job Board,Applied,2026-09-12
+APP-0110,CAND-0110,Data Analyst,Job Board,Rejected,2026-09-15
+APP-0111,CAND-0111,Data Analyst,Referral,Applied,2026-09-01
+APP-0111,CAND-0111,Data Analyst,Referral,Screening,2026-09-08
+APP-0111,CAND-0111,Data Analyst,Referral,Interview,2026-09-12
+APP-0111,CAND-0111,Data Analyst,Referral,Final Interview,2026-09-20
+APP-0111,CAND-0111,Data Analyst,Referral,Offer,2026-09-24
+APP-0111,CAND-0111,Data Analyst,Referral,Hired,2026-09-25
+APP-0112,CAND-0112,Customer Success Manager,Company Careers,Applied,2026-11-11
+APP-0112,CAND-0112,Customer Success Manager,Company Careers,Screening,2026-11-22
+APP-0112,CAND-0112,Customer Success Manager,Company Careers,Interview,2026-12-01
+APP-0112,CAND-0112,Customer Success Manager,Company Careers,Rejected,2026-12-02
+APP-0113,CAND-0113,Customer Success Manager,Job Board,Applied,2026-09-16
+APP-0113,CAND-0113,Customer Success Manager,Job Board,Screening,2026-09-19
+APP-0113,CAND-0113,Customer Success Manager,Job Board,Interview,2026-09-26
+APP-0113,CAND-0113,Customer Success Manager,Job Board,Rejected,2026-09-30
+APP-0114,CAND-0114,Product Designer,LinkedIn,Applied,2026-11-03
+APP-0114,CAND-0114,Product Designer,LinkedIn,Screening,2026-11-11
+APP-0114,CAND-0114,Product Designer,LinkedIn,Rejected,2026-11-15
+APP-0115,CAND-0115,Product Designer,Company Careers,Applied,2026-09-13
+APP-0115,CAND-0115,Product Designer,Company Careers,Screening,2026-09-25
+APP-0115,CAND-0115,Product Designer,Company Careers,Interview,2026-09-27
+APP-0115,CAND-0115,Product Designer,Company Careers,Final Interview,2026-10-09
+APP-0116,CAND-0116,Customer Success Manager,Job Board,Applied,2026-08-18
+APP-0116,CAND-0116,Customer Success Manager,Job Board,Screening,2026-08-23
+APP-0116,CAND-0116,Customer Success Manager,Job Board,Interview,2026-08-30
+APP-0116,CAND-0116,Customer Success Manager,Job Board,Final Interview,2026-09-04
+APP-0116,CAND-0116,Customer Success Manager,Job Board,Offer,2026-09-16
+APP-0117,CAND-0117,Software Engineer,Company Careers,Applied,2026-08-18
+APP-0117,CAND-0117,Software Engineer,Company Careers,Screening,2026-08-20
+APP-0117,CAND-0117,Software Engineer,Company Careers,Interview,2026-08-29
+APP-0117,CAND-0117,Software Engineer,Company Careers,Final Interview,2026-09-05
+APP-0117,CAND-0117,Software Engineer,Company Careers,Rejected,2026-09-08
+APP-0118,CAND-0118,Product Designer,Job Board,Applied,2026-11-19
+APP-0118,CAND-0118,Product Designer,Job Board,Screening,2026-11-29
+APP-0118,CAND-0118,Product Designer,Job Board,Rejected,2026-12-04
+APP-0119,CAND-0119,Product Designer,Job Board,Applied,2026-11-09
+APP-0120,CAND-0120,Product Designer,Job Board,Applied,2026-10-29
+APP-0120,CAND-0120,Product Designer,Job Board,Rejected,2026-10-30

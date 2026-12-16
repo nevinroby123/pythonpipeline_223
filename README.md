@@ -1,34 +1,26 @@
-# Personal Expense and Subscription Tracker
+# Practical Python Projects
 
-This tool helps you understand where your money goes and notice recurring payments. It reads transactions exported as a CSV, totals expenses by month and category, flags descriptions that appear in multiple months, and saves a spending chart.
+Small, complete Python projects built around real workflows. Each project includes a runnable app, example data, and setup instructions.
 
-## Setup
+## Featured project: Recruitment Pipeline Insights
 
-Install Python, then install the required packages:
+An interactive dashboard for reviewing hiring funnel conversion, sourcing outcomes, time to hire, and applications that may need attention. It uses synthetic, anonymized sample data and can also analyze a CSV export.
 
-```bash
-pip install -r requirements.txt
-```
+- [Project guide and demo data](projects/recruitment-pipeline-insights/README.md)
+- [Run the dashboard](projects/recruitment-pipeline-insights/README.md#run-locally)
+- [Dashboard source](projects/recruitment-pipeline-insights/app.py)
 
-## Prepare your transactions
+## Personal Expense and Subscription Tracker
 
-Use `transactions.csv` as a template. It must have these columns: `date`, `description`, `amount`, and `category`.
+A CSV-based tool that summarizes monthly spending, flags repeated merchant descriptions, and creates a spending chart.
 
-- Use dates such as `2026-01-15`.
-- Enter expenses as positive amounts.
-- Enter income and refunds as negative amounts so they are excluded from expense totals.
-- Keep merchant descriptions consistent across months to help identify repeat payments.
+- [Setup and usage](README-expense-tracker.md)
+- Run it from the repository root with `python main.py`.
 
-Replace the sample rows with transactions from your own CSV export. Remove account numbers or other personal details before sharing the file.
+## Technology
 
-## Run
+Python, pandas, Streamlit, Plotly, and CSV-based data workflows.
 
-```bash
-python main.py
-```
+## Data and privacy
 
-The program prints monthly category totals and possible recurring payments. It saves `monthly_spending.png` in the project directory.
-
-## How recurring payments are flagged
-
-A payment description is listed when it appears as an expense in at least two different months. This is a simple clue for review, not a guarantee that a payment is a subscription. Descriptions that vary between transactions may not be grouped together.
+The recruitment dashboard's sample dataset is synthetic and uses anonymized candidate IDs. Avoid uploading names, contact details, protected characteristics, or other sensitive personal information. The dashboard provides process insights; it does not rank candidates or recommend hiring decisions.
