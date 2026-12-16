@@ -2,6 +2,7 @@
 
 from datetime import datetime, timedelta, timezone
 import csv
+import math
 from pathlib import Path
 
 START = datetime(2026, 11, 16, tzinfo=timezone.utc)
@@ -14,7 +15,7 @@ def make_sample_rows():
     for day_index in range(30):
         for hour in range(24):
             timestamp = START + timedelta(days=day_index, hours=hour)
-            usage = 0.22 + 0.12 * (1 + __import__("math").sin(hour / 24 * 2 * __import__("math").pi))
+            usage = 0.22 + 0.12 * (1 + math.sin(hour / 24 * 2 * math.pi))
             if 6 <= hour <= 8:
                 usage += 0.45
             if 17 <= hour <= 21:
