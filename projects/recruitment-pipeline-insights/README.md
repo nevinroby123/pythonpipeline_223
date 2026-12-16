@@ -2,6 +2,11 @@
 
 An interactive dashboard for reviewing hiring funnel conversion, sourcing outcomes, time to hire, and applications waiting too long in a stage. It uses synthetic demo data by default and can also analyze a CSV export with the documented schema.
 
+## Preview
+
+![Static dashboard preview made from the included synthetic demo data](assets/dashboard-preview.png)
+
+This image is a static preview of the dashboard layout. Run the app locally to use its filters, hover details, and upload your own CSV.
 ## Run locally
 
 From this directory, install dependencies and start the dashboard:

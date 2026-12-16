@@ -123,7 +123,7 @@ def render_dashboard(events):
         else:
             figure = px.funnel(funnel, x="Applications", y="Stage", color_discrete_sequence=["#5B6CFF"])
             figure.update_layout(margin=dict(l=10, r=10, t=10, b=10), height=360)
-            st.plotly_chart(figure, use_container_width=True)
+            st.plotly_chart(figure, width="stretch")
 
         st.subheader("Stage conversion")
         conversion_rows = []
@@ -137,7 +137,7 @@ def render_dashboard(events):
                 else f"{count / previous_count:.0%}",
             })
             previous_count = count
-        st.dataframe(pd.DataFrame(conversion_rows), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(conversion_rows), hide_index=True, width="stretch")
 
     with right:
         st.subheader("Source performance")
@@ -162,12 +162,12 @@ def render_dashboard(events):
             )
             figure.update_yaxes(tickformat=".0%", range=[0, 1])
             figure.update_layout(margin=dict(l=10, r=10, t=10, b=10), height=360)
-            st.plotly_chart(figure, use_container_width=True)
+            st.plotly_chart(figure, width="stretch")
             st.dataframe(
                 source_summary.assign(hire_rate=source_summary["hire_rate"].map(lambda value: f"{value:.0%}")),
                 column_config={"source": "Source", "applications": "Applications", "hires": "Hires", "hire_rate": "Hire rate"},
                 hide_index=True,
-                use_container_width=True,
+                width="stretch",
             )
 
     st.subheader("Active applications to review")
@@ -184,7 +184,7 @@ def render_dashboard(events):
             "days_in_stage": "Days in stage",
             "last_changed_at": "Last update",
         })
-        st.dataframe(review, hide_index=True, use_container_width=True)
+        st.dataframe(review, hide_index=True, width="stretch")
 
     with st.expander("How to read these numbers"):
         st.markdown(
@@ -214,3 +214,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

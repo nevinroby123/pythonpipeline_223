@@ -6,6 +6,8 @@ Small, complete Python projects built around real workflows. Each project includ
 
 An interactive dashboard for reviewing hiring funnel conversion, sourcing outcomes, time to hire, and applications that may need attention. It uses synthetic, anonymized sample data and can also analyze a CSV export.
 
+![Recruitment dashboard preview](projects/recruitment-pipeline-insights/assets/dashboard-preview.png)
+
 - [Project guide and demo data](projects/recruitment-pipeline-insights/README.md)
 - [Run the dashboard](projects/recruitment-pipeline-insights/README.md#run-locally)
 - [Dashboard source](projects/recruitment-pipeline-insights/app.py)
