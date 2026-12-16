@@ -4,7 +4,7 @@ A local-first Streamlit app for keeping job applications, interview stages, foll
 
 ## Public demo
 
-[Open the sample-only dashboard](https://job-application-tracker.streamlit.app/). It is read-only and uses fictional records so visitors can explore the filters, application stages, and follow-up view without entering personal job-search details.
+[Open the sample-only dashboard](https://job-app-tracker-223-demo.streamlit.app/). It is read-only and uses fictional records so visitors can explore the filters, application stages, and follow-up view without entering personal job-search details.
 
 ## Features
 
