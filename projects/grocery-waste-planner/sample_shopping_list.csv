@@ -1,0 +1,5 @@
+item,quantity,unit,estimated_cost,priority,bought
+Bananas,6,items,1.20,Normal,False
+Oats,1,bag,1.80,Normal,False
+Olive oil,1,bottle,4.50,High,False
+Coffee,1,bag,3.75,Normal,True
