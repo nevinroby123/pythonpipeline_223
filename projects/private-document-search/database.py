@@ -31,6 +31,7 @@ class DocumentStore:
         with self._lock:
             if self._memory_connection is not None:
                 try:
+                    self._memory_connection.execute("PRAGMA foreign_keys = ON")
                     yield self._memory_connection
                     self._memory_connection.commit()
                 except Exception:
@@ -40,6 +41,7 @@ class DocumentStore:
                 connection = sqlite3.connect(self.database_path, timeout=5)
                 connection.row_factory = sqlite3.Row
                 connection.execute("PRAGMA busy_timeout = 5000")
+                connection.execute("PRAGMA foreign_keys = ON")
                 try:
                     yield connection
                     connection.commit()
