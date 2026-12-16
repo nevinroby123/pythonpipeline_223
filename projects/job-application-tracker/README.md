@@ -2,6 +2,10 @@
 
 A local-first Streamlit app for keeping job applications, interview stages, follow-up dates, job links, and private notes in one place.
 
+## Public demo
+
+[Open the sample-only dashboard](https://job-application-tracker.streamlit.app/). It is read-only and uses fictional records so visitors can explore the filters, application stages, and follow-up view without entering personal job-search details.
+
 ## Features
 
 - Track each role from Saved through Applied, Assessment, Interview, Offer, Rejected, or Withdrawn.
@@ -30,6 +34,6 @@ The app opens in your browser. On the first run, it copies the fictional example
 
 ## Your data
 
-The tracker is designed to run on your own computer. Do not deploy it as a shared public app: application details and notes are personal, and this simple version stores them in a local CSV rather than using per-user accounts. The generated `applications.csv` is excluded from Git so it is not accidentally committed. Use **Download a backup CSV** to make a copy.
+Run the editable tracker locally on your own computer. The separate public demo uses `public_app.py`, which only reads the included fictional sample dataset and has no controls for entering or saving visitor data. The local app stores your personal tracker in `applications.csv`, excluded from Git. Use **Download a backup CSV** to make a copy.
 
 The sample companies and application records are fictional. Job listing links use example.com placeholders.
