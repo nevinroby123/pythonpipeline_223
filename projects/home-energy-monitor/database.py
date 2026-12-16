@@ -2,6 +2,7 @@
 
 import os
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 
 import pandas as pd
@@ -33,17 +34,18 @@ def save_readings(readings):
         (row.timestamp.isoformat(), float(row.kwh))
         for row in readings.itertuples(index=False)
     ]
-    with connect() as connection:
+    with closing(connect()) as connection:
         connection.executemany(
             "INSERT OR REPLACE INTO readings (timestamp, kwh) VALUES (?, ?)",
             values,
         )
+        connection.commit()
     return len(values)
 
 
 def get_readings():
     """Return all readings in chronological order as a DataFrame."""
-    with connect() as connection:
+    with closing(connect()) as connection:
         readings = pd.read_sql_query(
             "SELECT timestamp, kwh FROM readings ORDER BY timestamp",
             connection,
