@@ -36,6 +36,15 @@ A local tracker for organizing job applications, interview stages, and follow-up
 - [Local tracker source](projects/job-application-tracker/app.py)
 - [Public sample-only app source](projects/job-application-tracker/public_app.py)
 
+## Grocery & Food Waste Planner
+
+A pantry and shopping planner that highlights food nearing its use-by date and estimates the cost of a grocery list.
+
+- [Open the public sample dashboard](https://grocery-waste-planner-223.streamlit.app/)
+- [Project guide and local setup](projects/grocery-waste-planner/README.md)
+- [Local editable app](projects/grocery-waste-planner/app.py)
+- [Read-only public demo](projects/grocery-waste-planner/public_app.py)
+
 ## Technology
 
 Python, pandas, Streamlit, Plotly, and CSV-based data workflows.
