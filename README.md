@@ -19,6 +19,14 @@ A CSV-based tool that summarizes monthly spending, flags repeated merchant descr
 - [Setup and usage](README-expense-tracker.md)
 - Run it from the repository root with `python main.py`.
 
+## Job Application Tracker
+
+A local-first dashboard for tracking application stages, interviews, and follow-up dates. Personal tracker data stays in a local CSV file.
+
+- [Project guide and setup](projects/job-application-tracker/README.md)
+- [Dashboard source](projects/job-application-tracker/app.py)
+- [Fictional sample data](projects/job-application-tracker/sample_applications.csv)
+
 ## Technology
 
 Python, pandas, Streamlit, Plotly, and CSV-based data workflows.
