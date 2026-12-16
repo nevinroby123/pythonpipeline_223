@@ -63,6 +63,14 @@ A local-first document knowledge base that searches PDF, DOCX, TXT, Markdown, an
 - [Local Streamlit app](projects/private-document-search/app.py)
 - [FastAPI service](projects/private-document-search/api.py)
 
+## Dublin Housing Affordability Observatory
+
+An interactive Dublin dashboard comparing first-time-buyer purchase prices, new and existing tenancy rents, and an editable household affordability scenario. The market snapshot is sourced from CSO and RTB/ESRI releases, with periods and assumptions shown in the app.
+
+- [Project guide, sources, and local setup](projects/dublin-housing-affordability/README.md)
+- [Dashboard source](projects/dublin-housing-affordability/app.py)
+- [Downloadable market-data snapshot](projects/dublin-housing-affordability/data/market_snapshot.csv)
+
 ## Technology
 
 Python, pandas, Streamlit, Plotly, and CSV-based data workflows.
