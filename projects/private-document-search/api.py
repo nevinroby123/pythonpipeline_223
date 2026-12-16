@@ -1,5 +1,7 @@
 """Local REST API for indexing text and searching document passages."""
 
+from pathlib import Path
+
 from fastapi import FastAPI, HTTPException, Query, status
 from pydantic import BaseModel, Field
 
@@ -37,7 +39,10 @@ def list_documents():
 def add_document(document: DocumentInput):
     """Index plain text supplied in a JSON request."""
     try:
-        prepared = prepare_document(document.filename + ".txt", document.text.encode("utf-8"), document.category)
+        filename = Path(document.filename).name
+        if Path(filename).suffix.lower() not in {".txt", ".md"}:
+            filename = f"{Path(filename).stem}.txt"
+        prepared = prepare_document(filename, document.text.encode("utf-8"), document.category)
         return get_store().index_document(prepared)
     except ValueError as error:
         raise HTTPException(status_code=400, detail=str(error)) from error
