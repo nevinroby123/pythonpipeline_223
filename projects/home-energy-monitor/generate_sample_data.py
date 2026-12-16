@@ -23,9 +23,9 @@ def make_sample_rows():
             if timestamp.weekday() >= 5:
                 usage += 0.08
             if day_index == 17 and hour == 18:
-                usage += 4.5
+                usage += 9.5
             if day_index == 24 and hour == 19:
-                usage += 3.8
+                usage += 8.8
             rows.append({"timestamp": timestamp.isoformat(), "kwh": round(usage, 3)})
     return rows
 
