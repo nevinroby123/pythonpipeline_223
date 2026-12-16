@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 import pytest
 
@@ -70,3 +72,11 @@ def test_forecast_uses_latest_seven_days():
     assert len(forecast) == 7
     assert forecast.iloc[0]["day"] == pd.Timestamp("2026-12-08", tz="UTC")
     assert forecast.iloc[0]["forecast_kwh"] == pytest.approx(100 / 7)
+
+
+def test_sample_data_includes_visible_usage_spikes():
+    sample_file = Path(__file__).parents[1] / "sample_meter_readings.csv"
+    readings, _ = clean_readings(pd.read_csv(sample_file))
+    daily = build_daily_summary(readings)
+
+    assert find_usage_spikes(daily)["is_spike"].sum() >= 2
