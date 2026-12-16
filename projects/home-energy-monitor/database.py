@@ -15,6 +15,8 @@ def connect():
     """Open the configured local database and ensure the readings table exists."""
     DATABASE_PATH.parent.mkdir(parents=True, exist_ok=True)
     connection = sqlite3.connect(DATABASE_PATH)
+    connection.execute("PRAGMA busy_timeout = 5000")
+    connection.execute("PRAGMA journal_mode = WAL")
     connection.execute(
         """
         CREATE TABLE IF NOT EXISTS readings (
