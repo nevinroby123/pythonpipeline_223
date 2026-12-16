@@ -47,9 +47,13 @@ def list_readings(
     """Return stored readings, optionally limited to a time window."""
     readings = get_readings()
     if start is not None:
-        readings = readings[readings["timestamp"] >= pd.Timestamp(start)]
+        start_time = pd.Timestamp(start)
+        start_time = start_time.tz_localize("UTC") if start_time.tzinfo is None else start_time.tz_convert("UTC")
+        readings = readings[readings["timestamp"] >= start_time]
     if end is not None:
-        readings = readings[readings["timestamp"] <= pd.Timestamp(end)]
+        end_time = pd.Timestamp(end)
+        end_time = end_time.tz_localize("UTC") if end_time.tzinfo is None else end_time.tz_convert("UTC")
+        readings = readings[readings["timestamp"] <= end_time]
     return readings.assign(timestamp=readings["timestamp"].astype(str)).to_dict("records")
 
 
