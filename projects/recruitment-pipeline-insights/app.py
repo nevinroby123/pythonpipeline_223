@@ -199,11 +199,13 @@ def render_dashboard(events):
 
 
 def main():
-    """Start the dashboard with an uploaded file or the included demo dataset."""
-    st.sidebar.markdown("### Data")
-    upload = st.sidebar.file_uploader("Upload an application events CSV", type=["csv"])
-    source = upload.getvalue() if upload else SAMPLE_FILE.read_bytes()
-    st.sidebar.caption("Using the included synthetic demo data." if not upload else "Using your uploaded data.")
+    """Start the public dashboard with synthetic demo data only."""
+    st.sidebar.markdown("### Demo data")
+    st.sidebar.caption(
+        "This public demo uses synthetic sample data only. To analyze your own "
+        "CSV, run a local copy and replace application_events.csv."
+    )
+    source = SAMPLE_FILE.read_bytes()
     try:
         events = load_events(source)
     except (ValueError, pd.errors.ParserError) as error:

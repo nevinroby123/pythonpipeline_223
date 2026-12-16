@@ -1,6 +1,6 @@
 # Recruitment Pipeline Insights
 
-An interactive dashboard for reviewing hiring funnel conversion, sourcing outcomes, time to hire, and applications waiting too long in a stage. It uses synthetic demo data by default and can also analyze a CSV export with the documented schema.
+An interactive dashboard for reviewing hiring funnel conversion, sourcing outcomes, time to hire, and applications waiting too long in a stage. The public demo uses synthetic data only. A local copy can analyze a CSV export with the documented schema.
 
 ## Preview
 
@@ -18,9 +18,9 @@ streamlit run app.py
 
 The app opens in your browser. The included `application_events.csv` is synthetic and contains anonymized candidate IDs only.
 
-## Upload your own data
+## Use your own data locally
 
-Upload a CSV with one row per application stage event and these columns:
+The public demo intentionally does not accept uploads. To analyze your own data, run a local copy and replace `application_events.csv` with your own CSV. Keep one row per application stage event and use these columns:
 
 | Column | Meaning |
 | --- | --- |
@@ -46,7 +46,7 @@ The funnel uses application history, while the active list uses each application
 
 ## Privacy and responsible use
 
-The sample data is synthetic. Use anonymized IDs and avoid uploading names, contact details, protected characteristics, or other sensitive personal data. This dashboard is for process analysis; it does not rank candidates or recommend hiring decisions. Review the data and context before acting on any apparent bottleneck.
+The public demo uses synthetic data. For local analysis, use anonymized IDs and avoid names, contact details, protected characteristics, or other sensitive personal data. This dashboard is for process analysis; it does not rank candidates or recommend hiring decisions. Review the data and context before acting on any apparent bottleneck.
 
 ## Project structure
 
